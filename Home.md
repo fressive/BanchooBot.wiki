@@ -2,7 +2,7 @@
 欢迎访问 __BanchooBot__ 的 wiki ！
 
 ## 使用教程
-- [Task](../task)
+- [Task](wiki/task)
 
 ## 开发
-- [插件](../developing-plugin)
+- [插件](wiki/developing-plugin)

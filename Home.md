@@ -5,4 +5,4 @@
 - [Task](wiki/task)
 
 ## 开发
-- [插件](wiki/developing-plugin)
+- [插件开发](wiki/插件开发)
